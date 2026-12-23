@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autmais": {
+      "type": "http",
+      "url": "https://mcp.autmais.com.br/mcp"
+    }
+  }
+}

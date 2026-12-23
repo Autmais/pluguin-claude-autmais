@@ -14,5 +14,5 @@
     "autmais"
   ],
   "privacyPolicyUrl": "https://www.autmais.com.br/politica-privacidade",
-  "icon": "assets/logo.png"
+  "icon": ".claude-plugin/icon.png"
 }

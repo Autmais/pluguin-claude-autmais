@@ -1,6 +1,6 @@
 {
   "name": "autmais",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Conecte o AutMais ao seu fluxo contábil e fiscal. Consulte empresas, documentos fiscais, vencimentos de certificados digitais, extratos bancários e informações contábeis. Execute operações disponíveis somente conforme as permissões do usuário conectado, com confirmação explícita para ações de alto risco. As funcionalidades dependem dos módulos contratados, do papel do usuário, das empresas liberadas e do consentimento concedido. O plugin não substitui a revisão de um profissional contábil.",
   "author": {
     "name": "AutMais Soluções e Automações LTDA"

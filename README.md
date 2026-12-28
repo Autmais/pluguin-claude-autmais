@@ -10,6 +10,16 @@ O plugin conecta o Claude ao servidor MCP do AutMais em `https://mcp.autmais.com
 
 Para ver a política de privacidade do AutMais, acesse https://www.autmais.com.br/politica-privacidade.
 
+## Permissões e acesso
+
+O plugin não tem permissões próprias. Cada consulta e cada alteração é feita com o usuário que entrou pela autenticação OAuth, e o servidor só responde com o que esse usuário já consegue ver ou fazer na plataforma web do AutMais. Ou seja, o Claude não enxerga nem altera nada além do seu acesso normal.
+
+- **Empresas e módulos**: você vê apenas as empresas liberadas ao seu usuário e os módulos a que ele tem acesso, conforme seu papel e departamento. Para conferir, peça ao Claude "meus acessos", que consulta o que esta autorização pode acessar.
+- **Ações de escrita**: exigem o mesmo acesso que a tela equivalente exige na plataforma. Se a plataforma recusar a ação para o seu usuário, o Claude também não a executa.
+- **Ferramenta ausente**: se uma ferramenta não aparecer para o Claude, falta escopo, módulo, departamento ou papel para o seu usuário. Nesse caso, peça a quem administra o acesso no AutMais que ajuste as permissões, ou reautorize a conexão. O plugin não contorna essa restrição.
+- **Responsabilidade**: as alterações feitas pelo Claude são executadas com o seu usuário, como se fossem feitas por você na plataforma. Revise antes de confirmar qualquer ação de alto risco.
+- **Dados sensíveis**: senhas, certificados e tokens não são exibidos nas respostas.
+
 ## O que o servidor pode fazer
 
 O servidor `autmais` expõe ferramentas de consulta e de escrita. Ferramentas de consulta apenas leem dados. As de escrita podem:
